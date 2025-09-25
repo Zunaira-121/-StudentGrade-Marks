@@ -1,0 +1,57 @@
+body {
+      font-family: Arial, sans-serif;
+    
+      max-width: 600px;
+    margin:auto;
+    }
+.container{
+    background-color: cadetblue;
+
+}
+   h1{
+    text-align: center;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;;
+   }
+ input {
+      padding: 8px;
+      margin: 5px;
+    }
+
+    button {
+      padding: 8px 12px;
+      margin: 5px;
+    }
+
+     table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      padding: 10px;
+      border: 1px solid #ccc;
+      text-align: left;
+    } 
+
+    .low-score {
+      background-color: #f8d7da; /* Red background */
+    }
+
+    #average {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .delete-btn {
+      background-color: #d9534f;
+      color: white;
+      border: none;
+      cursor: pointer;
+      padding: 5px 10px;
+    }
+
+    .delete-btn:hover {
+      background-color: #c9302c;
+    }
